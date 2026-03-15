@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Test </title>
+    <style>
+        *{
+            margin: 0;
+        }
+        .left{
+            font-size: 40px;
+            color: rgb(17, 9, 58);
+            width: 800px;
+            padding: 26px;
+            position: relative;
+            overflow: hidden;
+        }
+        .left p{
+            color: black;
+            width: 800px;
+        }
+        button{
+            background-color: orangered;
+            color: aliceblue;
+            height: 40px;
+            width: 100px;
+            border-radius: 16px;
+        }
+        button:hover{
+            transition: 0.5s;
+            background-color: rgb(243, 237, 237);
+            color: black;
+        }
+        .right{
+            height: 500px;
+            width: 400px;
+            background-color: rgb(103, 61, 219);
+            position: absolute;
+            top: 90px;
+            left: 900px;
+            border-radius: 60px;
+            overflow: hidden;
+        }
+        .circle1{
+            background-color:orangered ;
+            height: 150px;
+            width: 150px;
+            border-radius: 100px;
+            position: absolute;
+            top: 150px;
+            left: 1175px;
+        }
+        .circle2{
+            background-color: orange;
+            height: 200px;
+            width: 200px;
+            border-radius: 100px;
+            position: absolute;
+            bottom: -50px;
+            left: -50px;
+        }
+        .bottom{
+            font-size: 40px;
+            padding: 26px;
+            width: 1000px;
+        }
+        nav{
+            font-size: 20px;
+            font-weight: bolder;
+            padding-top: 0px;
+            position: sticky;
+            top: 0px;
+            z-index: 10;
+        }
+        .top{
+            background-color: rgb(103, 61, 219);
+            display: flex;
+            justify-content: space-between;
+        }
+        .top li{
+            display: inline-block;
+            list-style: none;
+            margin: 16px;
+        }
+        .top a{
+            color: black;
+            text-decoration: none;
+            padding-right: 16px;
+            margin: 16px;
+        }
+        .top a:hover{
+            transition: 0.4s;
+            transition-timing-function: linear; /* default it will be in : ease */
+            color: orangered;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="top"> <a href="#"> Menu </a>
+            <ul>
+                <li> <a href="#"> Home </a>  </li>
+                <li> <a href="#"> About Me </a>  </li>
+                <li> <a href="#"> Contacts </a>  </li>
+            </ul>
+       </div> 
+    </nav>
+    <br>
+    <br>
+    <div class="left">
+        <h1> Welcome to our Website </h1>
+        <br>
+        <p>  Lorem ipsum dolor sit a unde dolor, quo obcaecati doloremque voluptatum beatae. NostrumVeritatis, magnam. </p>
+        <button> Get Started </button>
+    </div>
+    <div class="right"> 
+        <div class="circle2"> </div>
+    </div>
+    <div class="circle1"> </div>
+    <div class="bottom">
+        <h1> About Us </h1>
+        <br>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, animi suscipit? Atque ducimus, voluptate repellendus facilis aliquid impedit debitis explicabo adipisci qui illum itaque at? </p>
+    </div>
+</body>
+</html>
