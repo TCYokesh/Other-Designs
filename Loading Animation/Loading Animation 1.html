@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(5, 139, 31);
+            color: white;
+        }
+        #container{
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+        }
+        #para{
+            position: absolute;
+            top: 350px;
+            left: 690px;
+            font-weight: bolder;
+        }
+        #spinner{
+            position: absolute;
+            height: 20px;
+            width: 20px;
+            border: 3px solid rgb(5, 139, 31);
+            border-top: 3px solid white;
+            border-bottom: 3px solid white;
+            top: 320px;
+            left: 760px;
+            border-radius: 50%;
+            transition-property: transform;
+            animation-name: rotate;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes rotate{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+   <div id="Container">
+    <div id="box"></div>
+    <div id="spinner"></div>
+    <div id="para"> Please Wait while Loading </div>
+   </div> 
+</body>
+</html>
